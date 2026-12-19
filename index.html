@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b100d">
+  <title>NOVA MARKET | نوفا ماركت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    ✦ نوفا ماركت — كل احتياجاتك في مكان واحد
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#">
+      <span class="brand-icon">N</span>
+      <span>NOVA <small>MARKET</small></span>
+    </a>
+
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#categories">الأقسام</a>
+      <a href="#products">المنتجات</a>
+      <a href="#about">من نحن</a>
+    </nav>
+
+    <button class="cart-button" onclick="toggleCart()">
+      السلة <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">تجربة تسوق مختلفة</span>
+        <h1>كل ما تحتاجه<br>في <span>مكان واحد.</span></h1>
+        <p>اكتشف تشكيلة واسعة من المنتجات اليومية المختارة بعناية، بجودة تستحقها.</p>
+        <a href="#products" class="primary-button">اكتشف المنتجات ←</a>
+        <div class="hero-stats">
+          <div><strong>+500</strong><small>منتج متنوع</small></div>
+          <div><strong>جودة</strong><small>نهتم بالتفاصيل</small></div>
+          <div><strong>سهولة</strong><small>تسوق مريح</small></div>
+        </div>
+      </div>
+      <div class="hero-image"></div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">تسوق حسب احتياجك</span>
+          <h2>اكتشف الأقسام</h2>
+        </div>
+        <p>كل شيء منظم ليسهل عليك الوصول لما تريد.</p>
+      </div>
+      <div class="categories" id="categoryList"></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">اختياراتنا اليومية</span>
+          <h2>منتجات المتجر</h2>
+        </div>
+        <input id="searchInput" type="search" placeholder="ابحث عن منتج..." oninput="renderProducts()">
+      </div>
+
+      <div class="filters" id="filters"></div>
+      <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <section class="promo">
+      <div>
+        <span class="eyebrow">NOVA EXPERIENCE</span>
+        <h2>جودة تختارها.<br>وتجربة تستمتع بها.</h2>
+        <p>اجمع احتياجاتك في سلة واحدة وأرسل طلبك بسهولة.</p>
+        <a href="#products" class="primary-button">ابدأ التسوق</a>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <span class="eyebrow">أهلاً بك في نوفا</span>
+      <h2>التسوق اليومي،<br>بأسلوب جديد.</h2>
+      <p>نوفا ماركت نموذج متجر عصري يجمع المنتجات الأساسية في تجربة سهلة وأنيقة.</p>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-heading">
+      <h2>سلة المشتريات</h2>
+      <button onclick="toggleCart()">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <strong>المجموع: <span id="cartTotal">0</span> دج</strong>
+      <input id="customerName" placeholder="اسمك">
+      <input id="customerPhone" placeholder="رقم هاتفك">
+      <button class="primary-button" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+
+  <footer>
+    <a class="brand" href="#"><span class="brand-icon">N</span> NOVA MARKET</a>
+    <p>© 2026 NOVA MARKET — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
