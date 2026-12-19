@@ -4,35 +4,35 @@ const WHATSAPP_NUMBER = "213550000000"; // غيّر الرقم إلى رقم ا�
 const categories = [
   {
     name: "المواد الغذائية",
-    image: "https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=560&q=70"
   },
   {
     name: "الخضر والفواكه",
-    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=560&q=70"
   },
   {
     name: "الحليب ومشتقاته",
-    image: "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=560&q=70"
   },
   {
     name: "اللحوم والدجاج",
-    image: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=560&q=70"
   },
   {
     name: "المشروبات",
-    image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=560&q=70"
   },
   {
     name: "الحلويات والمقرمشات",
-    image: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=560&q=70"
   },
   {
     name: "مواد التنظيف",
-    image: "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&&qw=560&q=70"
   },
   {
     name: "العناية الشخصية",
-    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"
+    image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=560&q=70"
   }
 ];
 
